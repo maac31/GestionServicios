@@ -1,0 +1,26 @@
+.dashboard-header {
+  margin-bottom: 30px;
+}
+
+.cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 20px;
+}
+
+.card {
+  background: var(--surface);
+  padding: 20px;
+  border-radius: var(--radius);
+  border: 1px solid var(--border);
+}
+
+.card h3 {
+  font-size: 14px;
+  color: var(--muted);
+}
+
+.card p {
+  font-size: 28px;
+  margin-top: 8px;
+}
