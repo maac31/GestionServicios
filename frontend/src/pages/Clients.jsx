@@ -24,7 +24,6 @@ function Clients() {
     loadClients();
   }, []);
 
-  // ABRIR MODAL PARA EDITAR
   const openEditModal = (client) => {
     setSelectedClient(client);
     setName(client.name);
@@ -32,7 +31,6 @@ function Clients() {
     setEmail(client.email);
   };
 
-  // ABRIR MODAL PARA CREAR
   const openCreateModal = () => {
     setSelectedClient({});
     setName("");
@@ -67,7 +65,6 @@ function Clients() {
 
   return (
     <div className="app-layout">
-      {/* SIDEBAR */}
       <aside className="sidebar">
         <h2>Gestión</h2>
         <a href="/dashboard">Dashboard</a>
@@ -76,7 +73,6 @@ function Clients() {
         <a href="/orders">Órdenes</a>
       </aside>
 
-      {/* CONTENIDO */}
       <main className="content">
         <div className="page-header">
           <h1>Clientes</h1>
@@ -114,7 +110,6 @@ function Clients() {
         </div>
       </main>
 
-      {/* MODAL */}
       {selectedClient !== null && (
         <div className="modal-overlay">
           <div className="modal">

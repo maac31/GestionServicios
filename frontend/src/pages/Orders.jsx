@@ -37,7 +37,6 @@ function Orders() {
     loadData();
   }, []);
 
-  // FILTRO POR TELÉFONO
   useEffect(() => {
     if (!phoneFilter) {
       setFilteredOrders(orders);
@@ -62,7 +61,6 @@ function Orders() {
 
   return (
     <div className="app-layout">
-      {/* SIDEBAR */}
       <aside className="sidebar">
         <h2>Gestión</h2>
         <a href="/dashboard">Dashboard</a>
@@ -71,9 +69,7 @@ function Orders() {
         <a href="/orders">Órdenes</a>
       </aside>
 
-      {/* CONTENIDO */}
       <main className="content">
-        {/* HEADER */}
         <div className="page-header">
           <h1>Órdenes</h1>
 
@@ -86,7 +82,6 @@ function Orders() {
           </button>
         </div>
 
-        {/* FILTRO */}
         <div className="filter-bar">
           <input
             type="text"
@@ -96,7 +91,6 @@ function Orders() {
           />
         </div>
 
-        {/* FORMULARIO CREAR ORDEN */}
         {showForm && (
           <div className="form-card">
             <h3>Nueva Orden</h3>

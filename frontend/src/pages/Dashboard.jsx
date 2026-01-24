@@ -35,7 +35,6 @@ export default function Dashboard() {
 
   return (
     <div className="app-layout">
-      {/* SIDEBAR */}
       <aside className="sidebar">
         <h2>Gestión</h2>
         <a href="/dashboard">Dashboard</a>
@@ -44,7 +43,6 @@ export default function Dashboard() {
         <a href="/orders">Órdenes</a>
       </aside>
 
-      {/* CONTENIDO */}
       <main className="content">
         <div className="dashboard-header">
           <h1>Dashboard</h1>

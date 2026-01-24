@@ -33,7 +33,6 @@ function Services() {
 
   return (
     <div className="app-layout">
-      {/* SIDEBAR */}
       <aside className="sidebar">
         <h2>Gestión</h2>
         <a href="/dashboard">Dashboard</a>
@@ -42,9 +41,7 @@ function Services() {
         <a href="/orders">Órdenes</a>
       </aside>
 
-      {/* CONTENIDO */}
       <main className="content">
-        {/* HEADER */}
         <div className="page-header">
           <h1>Servicios</h1>
 
@@ -57,7 +54,6 @@ function Services() {
           </button>
         </div>
 
-        {/* FORMULARIO */}
         {showForm && (
           <div className="form-card">
             <h3>Nuevo Servicio</h3>
@@ -86,7 +82,6 @@ function Services() {
           </div>
         )}
 
-        {/* TABLA */}
         <div className="table-wrapper">
           <table className="table">
             <thead>

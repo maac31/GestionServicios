@@ -35,7 +35,7 @@
 .page-header {
   display: flex;
   align-items: center;
-  justify-content: space-between; /* título izquierda, botón derecha */
+  justify-content: space-between; 
   margin-bottom: 24px;
 }
 

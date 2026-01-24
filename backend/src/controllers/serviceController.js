@@ -1,6 +1,5 @@
 const { Service } = require("../models");
 
-// 📌 Obtener todos los servicios
 exports.getAll = async (req, res) => {
   try {
     const services = await Service.findAll({
@@ -12,7 +11,6 @@ exports.getAll = async (req, res) => {
   }
 };
 
-// 📌 Crear un servicio
 exports.create = async (req, res) => {
   try {
     const { name, description, price } = req.body;
@@ -33,7 +31,6 @@ exports.create = async (req, res) => {
   }
 };
 
-// 📌 Actualizar servicio
 exports.update = async (req, res) => {
   try {
     const { id } = req.params;
@@ -50,7 +47,6 @@ exports.update = async (req, res) => {
   }
 };
 
-// 📌 Eliminar servicio
 exports.remove = async (req, res) => {
   try {
     const { id } = req.params;

@@ -5,7 +5,7 @@ function Modal({ title, children, onClose }) {
     <div className="modal-overlay" onClick={onClose}>
       <div
         className="modal"
-        onClick={(e) => e.stopPropagation()} // evita cerrar al click interno
+        onClick={(e) => e.stopPropagation()} 
       >
         <h3>{title}</h3>
 

@@ -1,6 +1,5 @@
 const { Order, User, Client, Service } = require("../models");
 
-// 📌 Obtener todas las órdenes (con relaciones)
 exports.getAll = async (req, res) => {
   try {
     const orders = await Order.findAll({
@@ -18,7 +17,6 @@ exports.getAll = async (req, res) => {
   }
 };
 
-// 📌 Crear orden
 exports.create = async (req, res) => {
   try {
     const { clientId, serviceId } = req.body;
@@ -32,7 +30,7 @@ exports.create = async (req, res) => {
     const order = await Order.create({
   ClientId: clientId,
   ServiceId: serviceId,
-  UserId: req.user.id, // viene del JWT
+  UserId: req.user.id, 
   status: "pendiente",
 });
 
@@ -42,7 +40,6 @@ exports.create = async (req, res) => {
   }
 };
 
-// 📌 Actualizar estado de la orden
 exports.updateStatus = async (req, res) => {
   try {
     const { id } = req.params;
@@ -70,7 +67,6 @@ exports.updateStatus = async (req, res) => {
 };
 
 
-// 📌 Eliminar orden
 exports.remove = async (req, res) => {
   try {
     const { id } = req.params;

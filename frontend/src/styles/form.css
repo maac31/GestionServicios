@@ -19,9 +19,7 @@
   margin-bottom: 14px;
 }
 
-/* =======================
-   FILTRO DE ÓRDENES
-   ======================= */
+
 
 .filter-bar {
   display: flex;
@@ -43,19 +41,16 @@
   transition: all 0.2s ease;
 }
 
-/* Placeholder */
 .filter-bar input::placeholder {
   color: #94a3b8;
 }
 
-/* Focus elegante */
 .filter-bar input:focus {
   outline: none;
   border-color: #2563eb;
   box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.15);
 }
 
-/* Responsive */
 @media (max-width: 640px) {
   .filter-bar {
     flex-direction: column;
